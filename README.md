@@ -26,7 +26,7 @@ Controle financeiro para quem divide o cartão com outras pessoas. Mostra em que
 
 ### [Valorant StratHub](https://github.com/GuiCMoreira/valorant-strathub) ([demo](https://valorantstrathub.vercel.app))
 
-Plataforma para publicar, avaliar e encontrar estratégias de Valorant por agente e mapa. Foi meu trabalho de conclusão de curso na FATEC. Escrevi o roteamento, a autenticação e a camada de dados em PHP 8, sem framework.
+Plataforma para publicar, avaliar e encontrar estratégias de Valorant por agente e mapa. Trabalho de conclusão de curso na FATEC, feito em grupo com Maria Fernanda Rizzo, João Victor Moraes e Gustavo Costa. Depois da entrega, reescrevi a aplicação em PHP 8 sem framework, com testes, análise estática e correções de segurança.
 
 `PHP` `PostgreSQL` `PHPUnit` `PHPStan` `Docker`
 
