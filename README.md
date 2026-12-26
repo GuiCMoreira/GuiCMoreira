@@ -14,9 +14,9 @@ Desenvolvedor full stack em Bragança Paulista, SP. Trabalho com sistemas de ges
 
 ### [Restaurant Digital](https://github.com/GuiCMoreira/restaurant-digital) ([demo](https://restaurant-digital-web.vercel.app))
 
-Cardápio digital e gestão de pedidos para restaurante. Cliente, cozinha e garçom têm cada um o seu app em Next.js, e quatro serviços NestJS trocam eventos pelo RabbitMQ. As telas se atualizam em tempo real por WebSocket.
+Cardápio digital e gestão de pedidos para restaurante. Cliente, cozinha e garçom têm cada um o seu app em Next.js, e quatro serviços NestJS trocam eventos pelo RabbitMQ. As telas se atualizam em tempo real por WebSocket, e os testes percorrem o fluxo inteiro, do pedido à conta fechada, a cada pull request.
 
-`TypeScript` `Next.js` `NestJS` `RabbitMQ` `Redis` `PostgreSQL`
+`TypeScript` `Next.js` `NestJS` `RabbitMQ` `Socket.IO` `PostgreSQL`
 
 ### [FinanceMy](https://github.com/GuiCMoreira/financemy)
 
